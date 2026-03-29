@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        header,footer {
+            text-align: center;
+            background-color: #8a7cc8; 
+            padding: 20px;
+            color: #ffffff;
+            margin: 0;
+            height: 80px;
+            font-size: 32px;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #e6d9f2; 
+            color: #000000;
+            margin-top: 5px;
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            text-align: center;
+            padding: 20px;
+            text-decoration: none;
+            color: #5c3a8a; 
+        }
+
+        nav ul li a:hover {
+            background-color: #f0e6ff; 
+        }
+
+        nav li {
+            float: left;
+        }
+
+        nav ul {
+            display: flex;
+            flex-direction: row;
+            list-style-type: none;
+        }
+
+        main {
+            display: flex;
+            flex-direction: row;
+            background-color: #f5f0ff; 
+            color: #4a2e5c;
+            padding: 20px;
+            height: auto;
+        }
+
+        main p {text-align: justify;}
+
+        aside, section, article {
+            padding: 5px;
+        }
+
+        aside h1, aside p, section h1, section p, article h1, article p {
+            padding: 2px;
+        }
+
+        @media screen and (max-width: 600px) {
+            main {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>My First Website</header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <aside>
+            <h2>Aside</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore rem at distinctio facere nemo optio repellendus sequi doloremque sint magni. Quas et ipsa ipsam perspiciatis delectus nesciunt repellat magni beatae.</p>
+     <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda eligendi porro amet aspernatur, cupiditate temporibus rem fugit quibusdam, eveniet repellendus earum! Sit dolores reiciendis earum dolore, eaque tempora ea natus!</p>
+        </aside>
+
+        <section>
+            <h2>Section</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore rem at distinctio facere nemo optio repellendus sequi doloremque sint magni. Quas et ipsa ipsam perspiciatis delectus nesciunt repellat magni beatae.</p>
+     <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda eligendi porro amet aspernatur, cupiditate temporibus rem fugit quibusdam, eveniet repellendus earum! Sit dolores reiciendis earum dolore, eaque tempora ea natus!</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quos explicabo doloribus natus beatae deleniti, commodi assumenda similique fuga, ullam quam vel, quo doloremque deserunt provident temporibus dicta. Sint, cum obcaecati.</p>
+        </section>
+
+        <article>
+            <h2>Article</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore rem at distinctio facere nemo optio repellendus sequi doloremque sint magni. Quas et ipsa ipsam perspiciatis delectus nesciunt repellat magni beatae.</p>
+     <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda eligendi porro amet aspernatur, cupiditate temporibus rem fugit quibusdam, eveniet repellendus earum! Sit dolores reiciendis earum dolore, eaque tempora ea natus!</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quos explicabo doloribus natus beatae deleniti, commodi assumenda similique fuga, ullam quam vel, quo doloremque deserunt provident temporibus dicta. Sint, cum obcaecati.</p>
+        </article>
+    </main>
+
+    <footer>This is my Footer Line</footer>
+</body>
+</html>
